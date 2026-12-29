@@ -12,7 +12,7 @@ on:
       OP_author:
         description: '定制作者'     
         required: false
-        default: 'kubulama' 
+        default: 'sheng' 
         type: string    
       CUSTOM_PLUGINS:
         description: '自定义插件名称，用空格分隔'
@@ -22,7 +22,7 @@ on:
       BUILD_DATE:
         description: '固件发布日期，留空则使用当天日期'
         required: false
-        default: '20260824'
+        default: ''
         type: string
 
 permissions:
