@@ -269,10 +269,7 @@ for patch in *.patch; do
 done
 
 
-# rust
-RUST_VERSION=1.95.0
-RUST_HASH=62b67230754da642a264ca0cb9fc08820c54e2ed7b3baba0289876d4cdb48c08
-sed -ri "s/(PKG_VERSION:=)[^\"]*/\1$RUST_VERSION/;s/(PKG_HASH:=)[^\"]*/\1$RUST_HASH/" feeds/packages/lang/rust/Makefile
+# rust: keep upstream feed version (1.96.0+ in v25.12.7 matches feeds/packages/lang/rust/patches)
 
 # fstools
 rm -rf package/system/fstools
